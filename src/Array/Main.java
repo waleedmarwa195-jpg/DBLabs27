@@ -1,17 +1,19 @@
 package Array;
 
-import java.util.Scanner;
-
 public class Main {
-
     public static void main(String[] args) {
-        Arrayss arr = new Arrayss();
-        int []num=new int[5];
-        System.out.println("Enter 5 numbers :");
+        System.out.println("Test");
 
-        for (int i =0 ; i< num.length ; i++){
-            System.out.println(i+1);
-            num[i] = Scanner.nextInt();
-        }
+        Arrayss arr1 = new Arrayss();
+        int[] a = {1, 2, 3, 4, 5, 6, 7};
+        Arrayss.Travelsal(a);
+        int search_result = arr1.linearSearch(a, 2);
+
+        if (search_result != -1)
+            System.out.println("Value found at index: " + search_result);
+        else
+            System.out.println("Value not found !");
+
+
     }
 }
